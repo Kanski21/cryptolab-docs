@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 728 232" width="728" height="232" role="img">
+  <defs></defs>
+  <rect width="728" height="232" rx="10" fill="#0B0B14"/>
+  <g transform="translate(14 14)">
+  <rect x="1" y="34" width="340" height="38" rx="6" fill="#14131E" stroke="#262435"/>
+  <text x="18" y="58" font-family="DejaVu Sans Mono, monospace" font-size="8.6" fill="#30D158" font-weight="normal" text-anchor="start">READS</text>
+  <text x="66" y="58" font-family="Carlito, Liberation Sans, sans-serif" font-size="11.6" fill="#F1F0F7" font-weight="normal" text-anchor="start">Public market data</text>
+  <rect x="1" y="80" width="340" height="38" rx="6" fill="#14131E" stroke="#262435"/>
+  <text x="18" y="104" font-family="DejaVu Sans Mono, monospace" font-size="8.6" fill="#30D158" font-weight="normal" text-anchor="start">READS</text>
+  <text x="66" y="104" font-family="Carlito, Liberation Sans, sans-serif" font-size="11.6" fill="#F1F0F7" font-weight="normal" text-anchor="start">Your capital and risk figure</text>
+  <rect x="1" y="126" width="340" height="38" rx="6" fill="#14131E" stroke="#262435"/>
+  <text x="18" y="150" font-family="DejaVu Sans Mono, monospace" font-size="8.6" fill="#30D158" font-weight="normal" text-anchor="start">READS</text>
+  <text x="66" y="150" font-family="Carlito, Liberation Sans, sans-serif" font-size="11.6" fill="#F1F0F7" font-weight="normal" text-anchor="start">A wallet balance, when you ask</text>
+  <rect x="359" y="34" width="340" height="38" rx="6" fill="rgba(255,69,58,.07)" stroke="#5C2A2E"/>
+  <text x="376" y="58" font-family="DejaVu Sans Mono, monospace" font-size="8.6" fill="#FF453A" font-weight="normal" text-anchor="start">NEVER</text>
+  <text x="424" y="58" font-family="Carlito, Liberation Sans, sans-serif" font-size="11.6" fill="#F1F0F7" font-weight="normal" text-anchor="start">Holds or moves money</text>
+  <rect x="359" y="80" width="340" height="38" rx="6" fill="rgba(255,69,58,.07)" stroke="#5C2A2E"/>
+  <text x="376" y="104" font-family="DejaVu Sans Mono, monospace" font-size="8.6" fill="#FF453A" font-weight="normal" text-anchor="start">NEVER</text>
+  <text x="424" y="104" font-family="Carlito, Liberation Sans, sans-serif" font-size="11.6" fill="#F1F0F7" font-weight="normal" text-anchor="start">Asks for a key or seed phrase</text>
+  <rect x="359" y="126" width="340" height="38" rx="6" fill="rgba(255,69,58,.07)" stroke="#5C2A2E"/>
+  <text x="376" y="150" font-family="DejaVu Sans Mono, monospace" font-size="8.6" fill="#FF453A" font-weight="normal" text-anchor="start">NEVER</text>
+  <text x="424" y="150" font-family="Carlito, Liberation Sans, sans-serif" font-size="11.6" fill="#F1F0F7" font-weight="normal" text-anchor="start">Places an order anywhere</text>
+  <text x="2" y="20" font-family="DejaVu Sans Mono, monospace" font-size="9.5" fill="#827F96" font-weight="normal" text-anchor="start">WHAT IT TOUCHES</text>
+  <text x="360" y="20" font-family="DejaVu Sans Mono, monospace" font-size="9.5" fill="#827F96" font-weight="normal" text-anchor="start">WHAT IT CANNOT TOUCH</text>
+  <text x="2" y="196" font-family="Carlito, Liberation Sans, sans-serif" font-size="11" fill="#B4B1C6" font-weight="normal" text-anchor="start">The right-hand column is a property of the code, not a setting an administrator could change.</text>
+  </g>
+</svg>

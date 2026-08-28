@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 728 274" width="728" height="274" role="img">
+  <defs></defs>
+  <rect width="728" height="274" rx="10" fill="#0B0B14"/>
+  <g transform="translate(14 14)">
+  <text x="2" y="16" font-family="DejaVu Sans Mono, monospace" font-size="9.5" fill="#8F7BFF" font-weight="normal" text-anchor="start">WHY THE BAR DOES NOT MOVE WHEN THE DAY IS QUIET</text>
+  <rect x="1" y="28" width="340" height="150" rx="6" fill="#14131E" stroke="#262435"/>
+  <text x="22" y="54" font-family="Carlito, Liberation Sans, sans-serif" font-size="13" fill="#F1F0F7" font-weight="bold" text-anchor="start">Lower the bar</text>
+  <text x="22" y="78" font-family="Carlito, Liberation Sans, sans-serif" font-size="11" fill="#B4B1C6" font-weight="normal" text-anchor="start">More signals per day</text>
+  <text x="22" y="100" font-family="Carlito, Liberation Sans, sans-serif" font-size="11" fill="#B4B1C6" font-weight="normal" text-anchor="start">A busier-looking platform</text>
+  <text x="22" y="122" font-family="Carlito, Liberation Sans, sans-serif" font-size="11" fill="#B4B1C6" font-weight="normal" text-anchor="start">Happier users, for a fortnight</text>
+  <text x="22" y="156" font-family="Carlito, Liberation Sans, sans-serif" font-size="10.5" fill="#FF453A" font-weight="normal" text-anchor="start">→ and then the record stops being true</text>
+  <rect x="359" y="28" width="340" height="150" rx="6" fill="rgba(48,209,88,.07)" stroke="#2A6440"/>
+  <text x="380" y="54" font-family="Carlito, Liberation Sans, sans-serif" font-size="13" fill="#F1F0F7" font-weight="bold" text-anchor="start">Leave the bar</text>
+  <text x="380" y="78" font-family="Carlito, Liberation Sans, sans-serif" font-size="11" fill="#B4B1C6" font-weight="normal" text-anchor="start">Quiet days stay quiet</text>
+  <text x="380" y="100" font-family="Carlito, Liberation Sans, sans-serif" font-size="11" fill="#B4B1C6" font-weight="normal" text-anchor="start">WAIT is reported as an answer</text>
+  <text x="380" y="122" font-family="Carlito, Liberation Sans, sans-serif" font-size="11" fill="#B4B1C6" font-weight="normal" text-anchor="start">Fewer cards, each one measured</text>
+  <text x="380" y="156" font-family="Carlito, Liberation Sans, sans-serif" font-size="10.5" fill="#30D158" font-weight="normal" text-anchor="start">→ the published numbers keep meaning something</text>
+  <rect x="1" y="192" width="698" height="52" rx="6" fill="#1A1926" stroke="#262435"/>
+  <text x="22" y="216" font-family="Carlito, Liberation Sans, sans-serif" font-size="11.6" fill="#F1F0F7" font-weight="bold" text-anchor="start">The threshold is set by what the model measured, never by how the day looks.</text>
+  <text x="22" y="234" font-family="Carlito, Liberation Sans, sans-serif" font-size="11" fill="#827F96" font-weight="normal" text-anchor="start">A platform that manufactures signals on a quiet day is not more useful. It is only louder.</text>
+  </g>
+</svg>

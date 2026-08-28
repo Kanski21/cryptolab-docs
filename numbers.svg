@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 728 116" width="728" height="116" role="img">
+  <defs></defs>
+  <rect width="728" height="116" rx="10" fill="#0B0B14"/>
+  <g transform="translate(14 14)">
+  <rect x="1.0" y="1" width="172" height="86" rx="6" fill="#14131E" stroke="#262435"/>
+  <text x="19.0" y="44" font-family="DejaVu Sans Mono, monospace" font-size="27" fill="#8F7BFF" font-weight="normal" text-anchor="start">1,150</text>
+  <text x="19.0" y="66" font-family="Carlito, Liberation Sans, sans-serif" font-size="10.2" fill="#827F96" font-weight="normal" text-anchor="start">trading pairs reachable</text>
+  <rect x="176.33333333333334" y="1" width="172" height="86" rx="6" fill="#14131E" stroke="#262435"/>
+  <text x="194.33333333333334" y="44" font-family="DejaVu Sans Mono, monospace" font-size="27" fill="#8F7BFF" font-weight="normal" text-anchor="start">2</text>
+  <text x="194.33333333333334" y="66" font-family="Carlito, Liberation Sans, sans-serif" font-size="10.2" fill="#827F96" font-weight="normal" text-anchor="start">venues, live</text>
+  <rect x="351.6666666666667" y="1" width="172" height="86" rx="6" fill="#14131E" stroke="#262435"/>
+  <text x="369.6666666666667" y="44" font-family="DejaVu Sans Mono, monospace" font-size="27" fill="#8F7BFF" font-weight="normal" text-anchor="start">5</text>
+  <text x="369.6666666666667" y="66" font-family="Carlito, Liberation Sans, sans-serif" font-size="10.2" fill="#827F96" font-weight="normal" text-anchor="start">interface languages</text>
+  <rect x="527.0" y="1" width="172" height="86" rx="6" fill="#14131E" stroke="#262435"/>
+  <text x="545.0" y="44" font-family="DejaVu Sans Mono, monospace" font-size="27" fill="#30D158" font-weight="normal" text-anchor="start">0</text>
+  <text x="545.0" y="66" font-family="Carlito, Liberation Sans, sans-serif" font-size="10.2" fill="#827F96" font-weight="normal" text-anchor="start">of anyone's funds held</text>
+  </g>
+</svg>

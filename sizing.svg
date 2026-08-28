@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 728 210" width="728" height="210" role="img">
+  <defs></defs>
+  <rect width="728" height="210" rx="10" fill="#0B0B14"/>
+  <g transform="translate(14 14)">
+  <text x="2" y="16" font-family="DejaVu Sans Mono, monospace" font-size="9.5" fill="#8F7BFF" font-weight="normal" text-anchor="start">THE SIZE IS NOT A GUESS: IT IS DIVISION</text>
+  <rect x="1" y="28" width="226" height="92" rx="6" fill="#14131E" stroke="#262435"/>
+  <text x="19" y="52" font-family="Carlito, Liberation Sans, sans-serif" font-size="10.5" fill="#827F96" font-weight="normal" text-anchor="start">What you are willing to lose</text>
+  <text x="19" y="86" font-family="DejaVu Sans Mono, monospace" font-size="24" fill="#F1F0F7" font-weight="normal" text-anchor="start">€27</text>
+  <text x="19" y="106" font-family="Carlito, Liberation Sans, sans-serif" font-size="10" fill="#827F96" font-weight="normal" text-anchor="start">1% of €2,700</text>
+  <rect x="237" y="28" width="226" height="92" rx="6" fill="#14131E" stroke="#262435"/>
+  <text x="255" y="52" font-family="Carlito, Liberation Sans, sans-serif" font-size="10.5" fill="#827F96" font-weight="normal" text-anchor="start">How far the stop sits</text>
+  <text x="255" y="86" font-family="DejaVu Sans Mono, monospace" font-size="24" fill="#F1F0F7" font-weight="normal" text-anchor="start">4.00%</text>
+  <text x="255" y="106" font-family="Carlito, Liberation Sans, sans-serif" font-size="10" fill="#827F96" font-weight="normal" text-anchor="start">entry to stop</text>
+  <rect x="473" y="28" width="226" height="92" rx="6" fill="rgba(143,123,255,.08)" stroke="#8F7BFF"/>
+  <text x="491" y="52" font-family="Carlito, Liberation Sans, sans-serif" font-size="10.5" fill="#827F96" font-weight="normal" text-anchor="start">Therefore the size</text>
+  <text x="491" y="86" font-family="DejaVu Sans Mono, monospace" font-size="24" fill="#8F7BFF" font-weight="normal" text-anchor="start">€656</text>
+  <text x="491" y="106" font-family="Carlito, Liberation Sans, sans-serif" font-size="10" fill="#827F96" font-weight="normal" text-anchor="start">€675, less the fees</text>
+  <text x="232" y="82" font-family="DejaVu Sans Mono, monospace" font-size="20" fill="#827F96" font-weight="normal" text-anchor="middle">÷</text>
+  <text x="468" y="82" font-family="DejaVu Sans Mono, monospace" font-size="20" fill="#827F96" font-weight="normal" text-anchor="middle">=</text>
+  <rect x="1" y="132" width="698" height="46" rx="6" fill="rgba(52,210,240,.07)" stroke="#2A5C6B"/>
+  <text x="20" y="152" font-family="Carlito, Liberation Sans, sans-serif" font-size="11.5" fill="#F1F0F7" font-weight="bold" text-anchor="start">Confidence never enters this line.</text>
+  <text x="20" y="170" font-family="Carlito, Liberation Sans, sans-serif" font-size="11" fill="#B4B1C6" font-weight="normal" text-anchor="start">A three-dot signal and a one-dot signal of the same stop distance get the same size. What changes the size is the stop, not the mood.</text>
+  </g>
+</svg>

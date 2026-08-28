@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 728 316" width="728" height="316" role="img">
+  <defs></defs>
+  <rect width="728" height="316" rx="10" fill="#0B0B14"/>
+  <g transform="translate(14 14)">
+  <line x1="1" y1="44" x2="699" y2="44" stroke="#262435"/>
+  <circle cx="14.0" cy="44" r="7" fill="#0B0B14" stroke="#34D2F0" stroke-width="2"/>
+  <circle cx="14.0" cy="44" r="2.6" fill="#34D2F0"/>
+  <text x="1.0" y="26" font-family="DejaVu Sans Mono, monospace" font-size="9" fill="#34D2F0" font-weight="normal" text-anchor="start">PHASE 1</text>
+  <text x="1.0" y="74" font-family="Carlito, Liberation Sans, sans-serif" font-size="13.4" fill="#F1F0F7" font-weight="bold" text-anchor="start">Platform launch</text>
+  <text x="1.0" y="92" font-family="DejaVu Sans Mono, monospace" font-size="9.8" fill="#827F96" font-weight="normal" text-anchor="start">Public beta · soft launch</text>
+  <rect x="1.0" y="104" width="166" height="32" rx="4" fill="#14131E" stroke="#262435"/>
+  <circle cx="13.0" cy="120" r="2.4" fill="#34D2F0"/>
+  <text x="23.0" y="117" font-family="Carlito, Liberation Sans, sans-serif" font-size="9.6" fill="#B4B1C6" font-weight="normal" text-anchor="start">Full web platform,</text>
+  <text x="23.0" y="129" font-family="Carlito, Liberation Sans, sans-serif" font-size="9.6" fill="#B4B1C6" font-weight="normal" text-anchor="start">publicly released</text>
+  <rect x="1.0" y="142" width="166" height="32" rx="4" fill="#14131E" stroke="#262435"/>
+  <circle cx="13.0" cy="158" r="2.4" fill="#34D2F0"/>
+  <text x="23.0" y="155" font-family="Carlito, Liberation Sans, sans-serif" font-size="9.6" fill="#B4B1C6" font-weight="normal" text-anchor="start">Subscriptions as the</text>
+  <text x="23.0" y="167" font-family="Carlito, Liberation Sans, sans-serif" font-size="9.6" fill="#B4B1C6" font-weight="normal" text-anchor="start">way in</text>
+  <rect x="1.0" y="180" width="166" height="32" rx="4" fill="#14131E" stroke="#262435"/>
+  <circle cx="13.0" cy="196" r="2.4" fill="#34D2F0"/>
+  <text x="23.0" y="193" font-family="Carlito, Liberation Sans, sans-serif" font-size="9.6" fill="#B4B1C6" font-weight="normal" text-anchor="start">The record starts</text>
+  <text x="23.0" y="205" font-family="Carlito, Liberation Sans, sans-serif" font-size="9.6" fill="#B4B1C6" font-weight="normal" text-anchor="start">being published</text>
+  <circle cx="191.33333333333334" cy="44" r="7" fill="#0B0B14" stroke="#8F7BFF" stroke-width="2"/>
+  <circle cx="191.33333333333334" cy="44" r="2.6" fill="#8F7BFF"/>
+  <text x="178.33333333333334" y="26" font-family="DejaVu Sans Mono, monospace" font-size="9" fill="#8F7BFF" font-weight="normal" text-anchor="start">PHASE 2</text>
+  <text x="178.33333333333334" y="74" font-family="Carlito, Liberation Sans, sans-serif" font-size="13.4" fill="#F1F0F7" font-weight="bold" text-anchor="start">Token launch</text>
+  <text x="178.33333333333334" y="92" font-family="DejaVu Sans Mono, monospace" font-size="9.8" fill="#827F96" font-weight="normal" text-anchor="start">TGE · utility from day one</text>
+  <rect x="178.33333333333334" y="104" width="166" height="32" rx="4" fill="#14131E" stroke="#262435"/>
+  <circle cx="190.33333333333334" cy="120" r="2.4" fill="#8F7BFF"/>
+  <text x="200.33333333333334" y="117" font-family="Carlito, Liberation Sans, sans-serif" font-size="9.6" fill="#B4B1C6" font-weight="normal" text-anchor="start">Fair launch or curated</text>
+  <text x="200.33333333333334" y="129" font-family="Carlito, Liberation Sans, sans-serif" font-size="9.6" fill="#B4B1C6" font-weight="normal" text-anchor="start">listing</text>
+  <rect x="178.33333333333334" y="142" width="166" height="32" rx="4" fill="#14131E" stroke="#262435"/>
+  <circle cx="190.33333333333334" cy="158" r="2.4" fill="#8F7BFF"/>
+  <text x="200.33333333333334" y="155" font-family="Carlito, Liberation Sans, sans-serif" font-size="9.6" fill="#B4B1C6" font-weight="normal" text-anchor="start">The token becomes the</text>
+  <text x="200.33333333333334" y="167" font-family="Carlito, Liberation Sans, sans-serif" font-size="9.6" fill="#B4B1C6" font-weight="normal" text-anchor="start">access key</text>
+  <rect x="178.33333333333334" y="180" width="166" height="32" rx="4" fill="#14131E" stroke="#262435"/>
+  <circle cx="190.33333333333334" cy="196" r="2.4" fill="#8F7BFF"/>
+  <text x="200.33333333333334" y="193" font-family="Carlito, Liberation Sans, sans-serif" font-size="9.6" fill="#B4B1C6" font-weight="normal" text-anchor="start">Subscriptions remain,</text>
+  <text x="200.33333333333334" y="205" font-family="Carlito, Liberation Sans, sans-serif" font-size="9.6" fill="#B4B1C6" font-weight="normal" text-anchor="start">for those who prefer them</text>
+  <rect x="178.33333333333334" y="218" width="166" height="32" rx="4" fill="#14131E" stroke="#262435"/>
+  <circle cx="190.33333333333334" cy="234" r="2.4" fill="#8F7BFF"/>
+  <text x="200.33333333333334" y="231" font-family="Carlito, Liberation Sans, sans-serif" font-size="9.6" fill="#B4B1C6" font-weight="normal" text-anchor="start">Staking and locking</text>
+  <text x="200.33333333333334" y="243" font-family="Carlito, Liberation Sans, sans-serif" font-size="9.6" fill="#B4B1C6" font-weight="normal" text-anchor="start">for higher tiers</text>
+  <circle cx="368.6666666666667" cy="44" r="7" fill="#0B0B14" stroke="#B08CFF" stroke-width="2"/>
+  <circle cx="368.6666666666667" cy="44" r="2.6" fill="#B08CFF"/>
+  <text x="355.6666666666667" y="26" font-family="DejaVu Sans Mono, monospace" font-size="9" fill="#B08CFF" font-weight="normal" text-anchor="start">PHASE 3</text>
+  <text x="355.6666666666667" y="74" font-family="Carlito, Liberation Sans, sans-serif" font-size="13.4" fill="#F1F0F7" font-weight="bold" text-anchor="start">Reach and depth</text>
+  <text x="355.6666666666667" y="92" font-family="DejaVu Sans Mono, monospace" font-size="9.8" fill="#827F96" font-weight="normal" text-anchor="start">Channels · alerts · AI</text>
+  <rect x="355.6666666666667" y="104" width="166" height="32" rx="4" fill="#14131E" stroke="#262435"/>
+  <circle cx="367.6666666666667" cy="120" r="2.4" fill="#B08CFF"/>
+  <text x="377.6666666666667" y="117" font-family="Carlito, Liberation Sans, sans-serif" font-size="9.6" fill="#B4B1C6" font-weight="normal" text-anchor="start">Advanced signal</text>
+  <text x="377.6666666666667" y="129" font-family="Carlito, Liberation Sans, sans-serif" font-size="9.6" fill="#B4B1C6" font-weight="normal" text-anchor="start">channels</text>
+  <rect x="355.6666666666667" y="142" width="166" height="32" rx="4" fill="#14131E" stroke="#262435"/>
+  <circle cx="367.6666666666667" cy="158" r="2.4" fill="#B08CFF"/>
+  <text x="377.6666666666667" y="155" font-family="Carlito, Liberation Sans, sans-serif" font-size="9.6" fill="#B4B1C6" font-weight="normal" text-anchor="start">Custom alerts and a</text>
+  <text x="377.6666666666667" y="167" font-family="Carlito, Liberation Sans, sans-serif" font-size="9.6" fill="#B4B1C6" font-weight="normal" text-anchor="start">Telegram channel</text>
+  <rect x="355.6666666666667" y="180" width="166" height="32" rx="4" fill="#14131E" stroke="#262435"/>
+  <circle cx="367.6666666666667" cy="196" r="2.4" fill="#B08CFF"/>
+  <text x="377.6666666666667" y="200" font-family="Carlito, Liberation Sans, sans-serif" font-size="9.6" fill="#B4B1C6" font-weight="normal" text-anchor="start">Improved AI features</text>
+  <rect x="355.6666666666667" y="218" width="166" height="32" rx="4" fill="#14131E" stroke="#262435"/>
+  <circle cx="367.6666666666667" cy="234" r="2.4" fill="#B08CFF"/>
+  <text x="377.6666666666667" y="231" font-family="Carlito, Liberation Sans, sans-serif" font-size="9.6" fill="#B4B1C6" font-weight="normal" text-anchor="start">Referral and affiliate</text>
+  <text x="377.6666666666667" y="243" font-family="Carlito, Liberation Sans, sans-serif" font-size="9.6" fill="#B4B1C6" font-weight="normal" text-anchor="start">programme</text>
+  <circle cx="546.0" cy="44" r="7" fill="#0B0B14" stroke="#E8B15E" stroke-width="2"/>
+  <circle cx="546.0" cy="44" r="2.6" fill="#E8B15E"/>
+  <text x="533.0" y="26" font-family="DejaVu Sans Mono, monospace" font-size="9" fill="#E8B15E" font-weight="normal" text-anchor="start">PHASE 4</text>
+  <text x="533.0" y="74" font-family="Carlito, Liberation Sans, sans-serif" font-size="13.4" fill="#F1F0F7" font-weight="bold" text-anchor="start">Ecosystem growth</text>
+  <text x="533.0" y="92" font-family="DejaVu Sans Mono, monospace" font-size="9.8" fill="#827F96" font-weight="normal" text-anchor="start">Rewards · treasury</text>
+  <rect x="533.0" y="104" width="166" height="32" rx="4" fill="#14131E" stroke="#262435"/>
+  <circle cx="545.0" cy="120" r="2.4" fill="#E8B15E"/>
+  <text x="555.0" y="117" font-family="Carlito, Liberation Sans, sans-serif" font-size="9.6" fill="#B4B1C6" font-weight="normal" text-anchor="start">Staking rewards and</text>
+  <text x="555.0" y="129" font-family="Carlito, Liberation Sans, sans-serif" font-size="9.6" fill="#B4B1C6" font-weight="normal" text-anchor="start">governance rights</text>
+  <rect x="533.0" y="142" width="166" height="32" rx="4" fill="#14131E" stroke="#262435"/>
+  <circle cx="545.0" cy="158" r="2.4" fill="#E8B15E"/>
+  <text x="555.0" y="155" font-family="Carlito, Liberation Sans, sans-serif" font-size="9.6" fill="#B4B1C6" font-weight="normal" text-anchor="start">Buy-back, burn or</text>
+  <text x="555.0" y="167" font-family="Carlito, Liberation Sans, sans-serif" font-size="9.6" fill="#B4B1C6" font-weight="normal" text-anchor="start">treasury mechanisms</text>
+  <rect x="533.0" y="180" width="166" height="32" rx="4" fill="#14131E" stroke="#262435"/>
+  <circle cx="545.0" cy="196" r="2.4" fill="#E8B15E"/>
+  <text x="555.0" y="200" font-family="Carlito, Liberation Sans, sans-serif" font-size="9.6" fill="#B4B1C6" font-weight="normal" text-anchor="start">Partnerships</text>
+  <text x="2" y="278" font-family="Carlito, Liberation Sans, sans-serif" font-size="10.5" fill="#827F96" font-weight="normal" text-anchor="start">The sequence is deliberate: the platform earns its record before the token asks anyone to hold it.</text>
+  </g>
+</svg>

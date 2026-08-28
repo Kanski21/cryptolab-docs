@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 728 296" width="728" height="296" role="img">
+  <defs></defs>
+  <rect width="728" height="296" rx="10" fill="#0B0B14"/>
+  <g transform="translate(14 14)">
+  <rect x="1" y="1" width="698" height="266" rx="8" fill="#191826" stroke="#262435"/>
+  <text x="26" y="44" font-family="Carlito, Liberation Sans, sans-serif" font-size="19" fill="#F1F0F7" font-weight="bold" text-anchor="start">SOLUSDT</text>
+  <text x="142" y="44" font-family="Carlito, Liberation Sans, sans-serif" font-size="12" fill="#827F96" font-weight="normal" text-anchor="start">Solana</text>
+  <text x="674" y="40" font-family="Carlito, Liberation Sans, sans-serif" font-size="22" fill="#30D158" font-weight="bold" text-anchor="end">BUY</text>
+  <g fill="#8F7BFF"><circle cx="548" cy="58" r="4.2"/><circle cx="562" cy="58" r="4.2"/></g>
+  <circle cx="576" cy="58" r="4.2" fill="none" stroke="#827F96"/>
+  <text x="674" y="62" font-family="Carlito, Liberation Sans, sans-serif" font-size="11" fill="#827F96" font-weight="normal" text-anchor="end">clear, not certain</text>
+  <rect x="26" y="80" width="316" height="72" rx="6" fill="#14131E" stroke="#262435"/>
+  <text x="44" y="106" font-family="Carlito, Liberation Sans, sans-serif" font-size="11" fill="#827F96" font-weight="normal" text-anchor="start">Buy at a price up to</text>
+  <text x="44" y="134" font-family="DejaVu Sans Mono, monospace" font-size="20" fill="#F1F0F7" font-weight="normal" text-anchor="start">$118.19</text>
+  <rect x="358" y="80" width="316" height="72" rx="6" fill="#14131E" stroke="#262435"/>
+  <text x="376" y="106" font-family="Carlito, Liberation Sans, sans-serif" font-size="11" fill="#827F96" font-weight="normal" text-anchor="start">Get out if it goes wrong</text>
+  <text x="376" y="134" font-family="DejaVu Sans Mono, monospace" font-size="20" fill="#FF453A" font-weight="normal" text-anchor="start">$113.46</text>
+  <text x="498" y="134" font-family="DejaVu Sans Mono, monospace" font-size="12" fill="#827F96" font-weight="normal" text-anchor="start">−4.00%</text>
+  <rect x="26" y="162" width="316" height="72" rx="6" fill="#14131E" stroke="#262435"/>
+  <text x="44" y="188" font-family="Carlito, Liberation Sans, sans-serif" font-size="11" fill="#827F96" font-weight="normal" text-anchor="start">Take the profit</text>
+  <text x="44" y="216" font-family="DejaVu Sans Mono, monospace" font-size="20" fill="#30D158" font-weight="normal" text-anchor="start">$127.65</text>
+  <text x="166" y="216" font-family="DejaVu Sans Mono, monospace" font-size="12" fill="#827F96" font-weight="normal" text-anchor="start">+8.00%</text>
+  <rect x="358" y="162" width="316" height="72" rx="6" fill="#14131E" stroke="#262435"/>
+  <text x="376" y="188" font-family="Carlito, Liberation Sans, sans-serif" font-size="11" fill="#827F96" font-weight="normal" text-anchor="start">How much to put in</text>
+  <text x="376" y="216" font-family="DejaVu Sans Mono, monospace" font-size="20" fill="#F1F0F7" font-weight="normal" text-anchor="start">€656</text>
+  <text x="498" y="216" font-family="DejaVu Sans Mono, monospace" font-size="12" fill="#827F96" font-weight="normal" text-anchor="start">of your €2,700</text>
+  <text x="26" y="256" font-family="Carlito, Liberation Sans, sans-serif" font-size="11.5" fill="#827F96" font-weight="normal" text-anchor="start">If it goes wrong</text>
+  <text x="128" y="256" font-family="DejaVu Sans Mono, monospace" font-size="12.5" fill="#FF453A" font-weight="normal" text-anchor="start">−€27.00</text>
+  <text x="228" y="256" font-family="Carlito, Liberation Sans, sans-serif" font-size="11.5" fill="#827F96" font-weight="normal" text-anchor="start">If it works out</text>
+  <text x="322" y="256" font-family="DejaVu Sans Mono, monospace" font-size="12.5" fill="#30D158" font-weight="normal" text-anchor="start">+€51.73</text>
+  <text x="674" y="256" font-family="DejaVu Sans Mono, monospace" font-size="10" fill="#827F96" font-weight="normal" text-anchor="end">exchange fees already deducted</text>
+  </g>
+</svg>
