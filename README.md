@@ -1,3 +1,5 @@
+![CryptoLab](banner.jpg)
+
 # CryptoLab
 
 **Crypto market analysis that returns one readable trade plan per coin:**
@@ -15,8 +17,17 @@ Live platform: **[cryptolabhq.com](https://cryptolabhq.com)**
 | **[Product roadmap](ROADMAP.md)** | What the platform does today, the four phases ahead, and the rules that do not change on the way. |
 | **[User guide](USER-GUIDE.md)** | Every screen in the platform, in plain language. |
 
-Both are also available as PDF: [roadmap](CryptoLab-Roadmap.pdf) ·
-[user guide](CryptoLab-User-Guide.pdf).
+**On a phone, read the Markdown versions above.** GitHub's mobile viewer
+opens a PDF as a preview and often shows only the first page; the Markdown
+files render in full on any screen.
+
+To keep or forward a copy, download the PDF:
+[user guide](https://raw.githubusercontent.com/Kanski21/cryptolab-docs/main/CryptoLab-User-Guide.pdf) ·
+[roadmap](https://raw.githubusercontent.com/Kanski21/cryptolab-docs/main/CryptoLab-Roadmap.pdf).
+The same two files are served straight from the platform, which opens
+correctly on a phone as well:
+[cryptolabhq.com/docs/user-guide.pdf](https://cryptolabhq.com/docs/user-guide.pdf) ·
+[cryptolabhq.com/docs/roadmap.pdf](https://cryptolabhq.com/docs/roadmap.pdf).
 
 ---
 
