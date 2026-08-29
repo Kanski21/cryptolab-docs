@@ -8,12 +8,6 @@ What the platform already does, the four phases that follow, and the rules that 
 
 ---
 
-> **Read this before the roadmap**
->
-> No token has been created. There is no contract, no address and no sale. Everything below Phase 1 describes intention, not an offer, and nothing in it is a promise of value or return. Phases 2 and 4 go through a legal opinion before any part of them is offered to anyone.
-
----
-
 ## 1 · Where the platform stands today
 
 *Not a plan. The parts that already run.*
@@ -32,9 +26,9 @@ CryptoLab reads public market data and turns it into one readable plan per coin:
 
 ## 2 · The core launch sequence
 
-*Four phases, in this order and not another.*
+*Five phases, in this order and not another.*
 
-![Phase 1 platform launch, Phase 2 token launch, Phase 3 reach and depth, Phase 4 ecosystem growth](phases.svg)
+![Phase 1 platform launch, Phase 2 the social app, Phase 3 token and utility, Phase 4 channels and alerts, Phase 5 ecosystem growth](phases.svg)
 
 The order carries an argument. A token launched before the platform has a record asks people to hold something on the strength of a promise. A token launched after it has one asks them to hold something on the strength of published numbers, including the losing ones. The second is a harder sequence to execute and a much easier one to defend.
 
@@ -42,50 +36,66 @@ The order carries an argument. A token launched before the platform has a record
 
 ## 3 · Phase 1: Platform launch
 
-*Public beta · soft launch.*
+*Public beta, soft launch.*
 
-Official public release of the full web platform: registration open, subscriptions live, and the whole analysis surface (Today, Overview, Chart, Model, Backtest, Signals, Scanner, on-chain data and research) available to anyone who signs up.
+The whole analysis surface is open to anyone who signs up: Today, Overview, Chart, Model, Backtest, Signals, Scanner, on-chain data and research.
 
-- **Subscriptions are the way in.** Free, Pro and Business tiers, separated by how many pairs a user may watch and which screens are unlocked.
-- **The record starts accumulating in public.** Every signal closes itself and counts, so by the time Phase 2 arrives there is a history that was not written after the fact.
-- **Soft launch, deliberately.** The platform is opened while the signal history is still short, and says so, rather than waiting for a number that flatters it.
+- Open registration and the Free, Pro and Business plans
+- The record starts in public: every signal closes itself and counts
+- A soft launch with a short history, said out loud, instead of waiting for a number that flatters.
 
 ---
 
-## 4 · Phase 2: Token launch and utility activation
+## 4 · Phase 2: Building the app that aggregates fomo/pump social accounts
 
-*Goal: align users with the platform through ownership.*
+*All the socials in one app, with the graph built on top.*
 
-- **Token generation event.** Either a fair launch or a curated listing, on a venue chosen before issuance and named publicly.
-- **The token becomes the primary access key.** Holding (or staking) unlocks platform features, in place of paying a monthly price.
-- **The subscription stays.** Anyone who would rather not touch a wallet keeps a way in at the same tiers. That is a deliberate decision, not a transitional one.
-- **Utility is live from day one of the TGE.** The unlocking works the moment the token exists; it is not scheduled for a later release.
-- **Staking and locking** buy the higher tiers and fee discounts.
+- Wallets connect to the app and trading happens from it. The key is created and kept on the user's own device: no private key is ever sent to us or stored by us.
+- Have all socials from 1 app: build social graph in the app
+- X connection
+- Multiwallet still being considered
+- Grow multiple social accounts in multiple apps from 1 app, while having access to all social features.
+
+> **What the app never asks for.** A private key or a seed phrase. Trading from the app works by signing on the device, so the platform holds nothing and can move nothing. That is the same promise the analysis platform already makes, and it does not change because a second product is added next to it.
+
+---
+
+## 5 · Phase 3: Token and utility activation
+
+*The goal: ownership that goes together with use.*
+
+The token becomes a way into the platform, alongside the subscription. The venue is chosen and named publicly before issuance.
+
+- The utility works from day one of issuance, not later
+- The subscription stays: it is the way in without a wallet
+- The check reads a balance and nothing else, never a private key or a seed phrase
 
 ![Subscription and token as two ways into the same platform](two-doors.svg)
 
-> **How the access check works.** The platform reads a wallet balance and nothing else. It never asks for a private key or a seed phrase, never requests permission to move tokens, and cannot spend what it reads. A token that unlocks a tier is proof of holding, not a transfer of control.
+---
+
+## 6 · Phase 4: Signal channels and personal alerts
+
+*The signal reaches you where you already are.*
+
+- Perplexity bot for scanning candles and charts for better signals
+- Rules you set yourself, instead of one and the same feed for everybody.
+- A Telegram channel, on top of the account linking that already exists
+- Alerts on your terms: pairs, hours, signal strength
+- Extending the language-model layer that cites its sources or stays silent
+- A referral programme paid out of revenue, not out of the token
 
 ---
 
-## 5 · Phase 3: Advanced signal channels and custom alerts
+## 7 · Phase 5: Ecosystem growth
 
-*Reaching people where they already are.*
+*The longest phase, and the one with the most conditions on it.*
 
-- **Advanced signal channels and custom alerts.** Rules the user sets themselves, rather than one feed for everybody.
-- **A Telegram channel.** The delivery path most of this audience already uses; the account linking is already built.
-- **Improved AI features.** Extending the research and explanation layer that already cites its sources or says nothing.
-- **Referral and affiliate programme.** Growth paid for out of revenue that exists, rather than out of the token.
+What can only be done once there is something to share: revenue, a history and partners.
 
----
-
-## 6 · Phase 4: Token ecosystem growth
-
-*The longest-dated phase, and the one with the most conditions on it.*
-
-- **Staking rewards**: platform revenue share, boosted signal access, and governance rights over decisions that belong to holders.
-- **Buy-back and burn, or treasury mechanisms,** funded by platform subscription revenue.
-- **Partnerships** with venues, agent platforms and data providers.
+- Staking rewards: a share of revenue, wider access, voting rights
+- Buy-backs or a treasury, funded from the subscriptions
+- Partnerships with venues, agent platforms and data providers
 
 > **Conditional on legal review**
 >
@@ -93,7 +103,7 @@ Official public release of the full web platform: registration open, subscriptio
 
 ---
 
-## 7 · The rules that do not change
+## 8 · The rules that do not change
 
 *What growth is not allowed to cost.*
 
@@ -117,7 +127,7 @@ There is no route from a user account to live trading, and that is a property of
 
 ---
 
-## 8 · What is not decided
+## 9 · What is not decided
 
 *Stated plainly, so nobody has to guess.*
 
